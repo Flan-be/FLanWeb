@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<head>
+    <title>FLan</title>
+</head>
+
+<style>
+    .profile {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        background-image: url(img/devious.png);
+        background-size: cover;
+        object-fit: fill;
+        width: 500px;
+        height: auto;
+    }
+     
+    .profile:hover{
+        background-image: url(img/asleep.jpg);
+        background-size: cover;
+    }
+
+    .contact {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .contactItem {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-decoration:  none;
+        color: black;
+    }
+
+    .contactIn {
+        width: 100px;
+    }
+
+    .footer {
+        position: fixed;
+        right: 1;
+        bottom: 0;
+    }
+
+
+</style>
+
+<body style="background-color: blanchedalmond;">
+    <div class="profile">
+    </div>
+
+    <div style="text-align: center">
+
+        <h3>Name</h3>
+        <p>Francis Niño Miral Cahoy</p>
+        <h3>Sex</h3>
+        <p>Male</p>
+        <h3>Age</h3>
+        <p>20</p>
+        <h3>Address</h3>
+        <p>Carmen CDO</p>
+        <h3>Skills</h3>
+        <p>HTML, CSS, JS, Python, Lua (arduino), C</p>
+    </div>
+    
+    <div style="align-content: center; text-align: center;" >
+    <h3>Educational Background</h3>
+    <ul style="list-style-position: inside;">
+        <li>High School</li>
+        <ul>
+            <li>SRCB</li>
+        </ul>
+        <li>Elementary</li>
+        <ul>
+            <li>FEPS</li>
+        </ul>
+    </ul>
+    </div>
+
+    <div style="text-align: center">
+    <h3>Contact</h3>
+    </div>
+
+    <div class="contact" style="align-content: center">
+    <a href="https://www.facebook.com/sicnarf.yohac" class="contactItem" target="_blank">
+        <img src="img/fb.png" class="contactIn">
+        <span>facebook</span></a>
+    
+    <a href="https://github.com/Fwanu" class="contactItem" target="_blank">
+        <img src="img/github.png" class="contactIn">
+        <span style="text-align: center;">github <br>(got banned again)</span></a>
+    </div>
+
+    <button type="button" class="footer" onclick="test()"></p>
+    <script>
+        function test() {
+            document.body.style.backgroundImage = "url('img/bg.png')";
+            document.body.style.backgroundSize = 'cover';
+            document.body.style.backgroundRepeat = 'no-repeat';
+        }
+    </script>
+</body>
+
